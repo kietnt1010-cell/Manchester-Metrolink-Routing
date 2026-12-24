@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme {
+  --color-metro: #f2c500;
+  --color-metro-dark: #c9a400;
+}

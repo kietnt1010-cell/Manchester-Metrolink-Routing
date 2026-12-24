@@ -1,0 +1,12 @@
+node_modules/
+*.exe
+*.o
+dist/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data_pipeline/raw_data/
+data_pipeline/processed_data/cleaned_stop_times.csv
+data_pipeline/metrolink.db
+data_pipeline/database.sql
+*.log
